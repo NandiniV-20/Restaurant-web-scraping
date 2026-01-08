@@ -1,0 +1,3 @@
+Restaurant Web Scraping is a data collection project that extracts useful information from restaurant and food delivery websites automatically. The system gathers details such as restaurant name, address, cuisine type, ratings, customer reviews, menu items, prices, and availability. Web scraping tools are used to fetch raw data, which is then cleaned, structured, and stored in a database or file format for further analysis.
+
+The collected data can be used to compare restaurants, analyze customer preferences, identify popular dishes, study price trends, and support business or customer decision-making. This project reduces manual data collection, saves time, and demonstrates real-world use of web scraping, data cleaning, and basic data analysis techniques.
